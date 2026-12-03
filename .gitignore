@@ -35,3 +35,6 @@ docs/*.synctex.gz
 docs/*.fdb_latexmk
 docs/*.fls
 docs/_minted*
+
+# Local agent instructions (keep locally, untrack from git)
+agent.md
